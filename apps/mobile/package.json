@@ -18,7 +18,7 @@
     "@rhcp/config": "workspace:*",
     "@rhcp/shared-types": "workspace:*",
     "axios": "^1.7.9",
-    "i18next": "^24.2.2",
+    "i18next": "^26.3.4",
     "react": "18.3.1",
     "react-i18next": "^15.4.0",
     "react-native": "0.75.4",
